@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>JavaScript Dasar</title>
+</head>
+
+<body>
+
+    <script>
+
+        // FUNCTION KALKULATOR
+
+        function tambah(a, b) {
+            return a + b;
+        }
+
+        function kurang(a, b) {
+            return a - b;
+        }
+
+        function kali(a, b) {
+            return a * b;
+        }
+
+        function bagi(a, b) {
+            return a / b;
+        }
+
+
+        // FUNCTION LUAS SEGITIGA
+
+        function luasSegitiga(alas, tinggi) {
+            return 0.5 * alas * tinggi;
+        }
+
+
+        // FUNCTION KELILING LINGKARAN
+
+        function kelilingLingkaran(r) {
+            return 2 * 3.14 * r;
+        }
+
+
+        // FUNCTION BILANGAN PRIMA
+
+        function bilanganPrima(n) {
+
+            if (n <= 1) {
+                return false;
+            }
+
+            for (let i = 2; i < n; i++) {
+                if (n % i == 0) {
+                    return false;
+                }
+            }
+
+            return true;
+        }
+
+
+        // MENU UTAMA
+
+        let pilihan;
+
+        do {
+
+            console.log("=== MENU UTAMA ===");
+            console.log("1. Luas Segitiga");
+            console.log("2. Keliling Lingkaran");
+            console.log("3. Bilangan Prima");
+            console.log("4. Kalkulator");
+            console.log("5. Exit");
+
+            pilihan = Number(prompt("Masukkan pilihan:"));
+
+            if (pilihan == 1) {
+
+                let alas = Number(prompt("Masukkan alas:"));
+                let tinggi = Number(prompt("Masukkan tinggi:"));
+
+                console.log("Luas Segitiga: " + luasSegitiga(alas, tinggi));
+
+            }
+
+            else if (pilihan == 2) {
+
+                let r = Number(prompt("Masukkan jari-jari:"));
+
+                console.log("Keliling Lingkaran: " + kelilingLingkaran(r));
+
+            }
+
+            else if (pilihan == 3) {
+
+                let n = Number(prompt("Masukkan bilangan:"));
+
+                if (bilanganPrima(n)) {
+                    console.log(n + " adalah bilangan prima");
+                } else {
+                    console.log(n + " bukan bilangan prima");
+                }
+
+            }
+
+            else if (pilihan == 4) {
+
+                let a = Number(prompt("Masukkan angka pertama:"));
+                let b = Number(prompt("Masukkan angka kedua:"));
+
+                console.log("Penjumlahan: " + tambah(a, b));
+                console.log("Pengurangan: " + kurang(a, b));
+                console.log("Perkalian: " + kali(a, b));
+
+                if (b != 0) {
+                    console.log("Pembagian: " + bagi(a, b));
+                } else {
+                    console.log("Tidak bisa dibagi dengan nol");
+                }
+
+            }
+
+            else if (pilihan == 5) {
+
+                console.log("Program selesai");
+
+            }
+
+            else {
+
+                console.log("Pilihan tidak valid");
+
+            }
+
+        } while (pilihan != 5);
+
+    </script>
+
+</body>
+
+</html>
