@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lok if </title>
+</head>
+
+<body>
+
+<h2>cek hasil </h2>
+<p id="tempat-hasil"></p>
+
+     <script >
+    
+
+
+
+
+//    dasar 
+//                1
+//  let angka = prompt('apakah angka ini ganjil?','');
+// if (angka % 2 == 1) {alert('kamu benar!');}
+//  else{
+//       alert ('kamu salah ini  genap');}
+ 
+
+//             dasar
+//                    2
+ // let positif = prompt('apakah positif?','');
+ // if (positif >=0) {alert('ya ini positif');}
+ //else{
+ //    alert('ini negatif ')}
+
+
+
+ 
+//           dasar 
+//                    3
+    // let x = Number(prompt("Masukkan bilangan x"));
+    // let y = Number(prompt("Masukkan bilangan y"));
+
+// if (x > y) {
+//      alert("x lebih besar dari y");
+// } else if (x < y) {
+//     alert("x lebih kecil dari y");
+// } else {
+//     alert("x sama dengan y");
+// }
+
+
+//                dasar 
+//                     4
+//    let a = Number(prompt("masukan bilangan a"));
+//    let b = Number(prompt("masukan bilangan b"));
+//    if (a % b == 0) {
+//        alert("bilangan a adalah kelipatan dari bilangan b");
+//    } else {
+//        alert("bilangan a bukan kelipatan dari bilangan b");
+//    }
+
+
+
+//                      dasar 
+//                    5
+//    let nohari = Number(prompt("masukan nohari 1-7"));
+//         if (nohari == 1) {
+//            alert("hari miggu");
+//         }
+//         else if (nohari == 2) {
+//            alert("hari senin");
+//         }
+//         else if (nohari == 3) {
+//            alert("hari selasa"); 
+//        } 
+//        else if (nohari == 4) {
+//            alert("hari rabu"); 
+//        } 
+//        else if (nohari == 5) {
+//            alert("hari kamis"); 
+//        }
+//         else if (nohari == 6) {
+//            alert("hari jumat"); 
+//        } 
+//        else if (nohari == 7) {
+//            alert("hari sabtu"); 
+//        } 
+//       else {
+//            alert("nohari tidak valid bodo");
+//       }
+//
+//
+//
+//
+//
+//                   bagian 2
+//                   nomer 1
+//
+//        let  x = Number (prompt ("masukan angka x"));
+//     let  y = Number (prompt ("masukan angka y"));
+//
+//     if (x >  y) {
+//         alert("yang lebih besar" + x);
+//     }
+//     else if (x < y) {
+//        alert (" yang lebih besar" + y);
+//     }
+//
+//
+//
+//                      bagian 2 
+//                        no 2 
+ //function cekjenisakar(a, b, c) {
+ //           let D = (b * b) - (4 * a * c);
+ //           if (D > 0) {
+ //               return "karna D positive, maka jenisnya: akar real berbeda";
+ //           }
+ //           else if (D == 0) {
+ //               return "karna D adalah 0, maka jenisnya: akar real sama (kembar)";
+ //           }
+ //           else {
+ //               return "karna D negative, maka jenisnya: akar imaginer";
+ //           }
+ //       }
+ //       let jawaban = cekjenisakar(1, 1, 1);
+ //       document.getElementById("tempat-hasil").innerText = jawaban;
+
+
+
+
+
+//               bagian 2 
+//                 no 3
+//  let uts = Number(prompt("masukan nilai uts"));
+//    let uas = Number(prompt("masukan nilai uas"));
+//    let tugas = Number(prompt("masukan nilai tugas"));
+//
+//    let NA = (uts * 0.35) + (uas * 0.45) + (tugas * 0.20);
+//     
+//    if (NA >= 80 && NA <= 100) {
+//        indeks ="A"; 
+//    }else if (NA >= 70 && NA < 80){
+//        indeks ="B";
+//    }else if (NA >= 50 && NA < 70){
+//        indeks ="C";
+//    }else if (NA >= 40 && NA < 50){
+//        indeks ="D";
+//    
+//    } 
+//alert("nilai akhir anda adalah " + NA + "dengan indeks " + indeks );
+
+
+
+
+
+//                  bagia 2 
+//                  no 4
+//let x = Number(prompt("masukan bilangan x"))
+//    let y = Number(prompt("masukan bilangan y"))
+//    let z = Number(prompt("masukan bilangan z"))
+//     if (x > y && x > z) {
+//        alert("bilangan terbesar adalah" + x);
+//     }
+//     else if (y > x && y > z) {
+//        alert("bilangan terbesar adalah" + y);
+//     }
+//     else {
+//        alert("bilangan terbesar adalah" + z);
+//     }
+
+
+//                 bagian 2
+//                 no 5
+//let x = Number(prompt("masukan nilai x"));
+//   let y = Number(prompt("masukan nilai y"));
+//   if (x > 0 && y > 0) {
+//    alert("quadran I")
+//   }
+//   else if (x < 0 && y > 0){
+//    alert("quadran II")
+//   }
+//   else if (x < 0 && y < 0) {
+//    alert("quadran III")
+//   }
+//   else if (x > 0 && y < 0) {
+//    alert("quadran IV")
+//   }
+//   else{
+//    alert("titik berada pada sumbu, bukan di quadran");
+//   }
+
+
+
+
+
+
+
+//                      menengah soal 2
+//                      nomer 6
+//
+//    let tanggal = Number(prompt("Masukkan tanggal"));
+//    let bulan = Number(prompt("Masukkan bulan"));
+//
+//    let hari = tanggal;
+//
+//    if (bulan == 2) {
+//        hari = 31 + tanggal
+//    }
+//    else if (bulan == 3) {
+//        hari = 31 + 28 + tanggal;
+//    }
+//    else if (bulan == 4) {
+//        hari = 31 + 28 + 31 + tanggal;
+//    }
+//    else if (bulan == 5) {
+//        hari = 31 + 28 + 31 + 30 + tanggal;
+//    }
+//    else if (bulan == 6) {
+//        hari = 31 + 28 + 31 + 30 + 31 + tanggal;
+//    }
+//    else if (bulan == 7) {
+//        hari = 31 + 28 + 31 + 30 + 31 + 30 + tanggal;
+//    }
+//    else if (bulan == 8) {
+//        hari = 31 + 28 + 31 + 30 + 31 + 30 + 31 + tanggal;
+//    }
+//    else if (bulan == 9) {
+//        hari = 243 + tanggal;
+//    }
+//    else if (bulan == 10) {
+//        hari = 273 + tanggal;
+//    }
+//    else if (bulan == 11) {
+//        hari = 304 + tanggal;
+//    }
+//    else if (bulan == 12) {
+//        hari = 334 + tanggal;
+//    }
+//
+//    alert("Hari ke-" + hari);
+//
+//
+
+
+
+
+//                 ahli bagian 3
+//                 nomer 1
+// let masuk = Number(prompt("masukan jam masuk "));
+//    let keluar = Number(prompt("masukan jam keluar"));
+//    let lama; 
+//    if (keluar > masuk ){
+//        lama = keluar - masuk;
+//    }
+//    else {
+//        lama = (12 - masuk ) + keluar;
+//    }
+//    alert("lama bekerja " + lama + "jam");
+//
+//
+
+
+
+
+//
+//untuk soal  ahli bagian 3
+//nomer 2
+// tambahin ini di bawah nya 
+//
+//
+//if (lama <= 2){
+//   biaya = 1500; 
+//   }
+//else{
+// biaya = "1500 + (lama - 2) * 1000;
+//   }
+//alert("lama bekerja" + lama +"jam\nbiaya parkir rp" + biaya );
+//
+
+
+
+
+
+//Mahir No.3
+// let jamMulai = Number(prompt("Masukkan jam mulai:"));
+// let menitMulai = Number(prompt("Masukkan menit mulai:"));
+
+// let jamSelesai = Number(prompt("Masukkan jam selesai:"));
+// let menitSelesai = Number(prompt("Masukkan menit selesai:"));
+
+// let mulai = (jamMulai * 60) + menitMulai;
+// let selesai = (jamSelesai * 60) + menitSelesai;
+
+// if (selesai < mulai) {
+//     selesai = selesai + (24 * 60);
+// }
+
+// let lama = selesai - mulai;
+
+// let jam = Math.floor(lama / 60);
+// let menit = lama % 60;
+
+// console.log("Lama dalam menit: " + lama);
+// console.log("Lama waktu: " + jam + " jam " + menit + " menit");
+
+
+
+// //Mahir No.4
+// let jam = Number(prompt("Masukkan jam:"));
+// let menit = Number(prompt("Masukkan menit:"));
+
+// menit = menit + 1;
+
+// if (menit == 60) {
+//     menit = 0;
+//     jam = jam + 1;
+// }
+
+// console.log("Hasil setelah dinaikkan 1 menit: " + jam + " " + menit);
+
+// for (i = 1; i <= 5; i++) {
+//   console.log('Hello');
+// }
+
+// console.log(i);
+
+
+
+//Mahir No.5
+// let peserta = Number(prompt("Masukkan jumlah peserta:"));
+
+// let mobil = Math.ceil(peserta / 7);
+
+// console.log("Jumlah mobil yang diperlukan: " + mobil);
+
+
+
+//Mahir No.6
+// let n = Number(prompt("Masukkan jumlah hari:"));
+// let hari = ["SENIN", "SELASA", "RABU", "KAMIS", "JUMAT", "SABTU", "MINGGU"];
+// let hasil = n % 7;
+
+// console.log("Nama hari: " + hari[hasil]);
+
+
+
+//Mahir No.7
+// let n = Number(prompt("Masukkan bilangan 1-99:"));
+// let satuan = ["", "SATU", "DUA", "TIGA", "EMPAT","LIMA", "ENAM", "TUJUH", "DELAPAN","SEMBILAN"];
+// let hasil = "";
+
+// if (n >= 1 && n <= 9) {
+//     hasil = satuan[n];
+// } else if (n == 10) {
+//     hasil = "SEPULUH";
+// } else if (n == 11) {
+//     hasil = "SEBELAS";
+// } else if (n >= 12 && n <= 19) {
+//     hasil = satuan[n % 10] + " BELAS";
+// } else if (n >= 20 && n <= 99) {
+//     let puluhan = Math.floor(n / 10);
+//     let sisa = n % 10;
+
+//     hasil = satuan[puluhan] + " PULUH";
+
+//     if (sisa > 0) {
+//         hasil += " " + satuan[sisa];
+//     }
+// } else {
+//     hasil = "Bilangan harus 1-99!";
+// }
+
+// console.log(hasil);
+
+
+
+     </script>
+</body>
+</html> 
+
