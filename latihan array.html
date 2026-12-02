@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Latihan JavaScript</title>
+</head>
+
+<body>
+
+    <script>
+
+        function rataRata(angka) {
+            let total = 0;
+
+            for (let i = 0; i < angka.length; i++) {
+                total = total + angka[i];
+            }
+
+            return total / angka.length;
+        }
+
+        let nilai = [80, 90, 85, 75, 70];
+
+        console.log("1. Nilai rata-rata: " + rataRata(nilai));
+
+
+        function urutkanAngka(angka) {
+            let hasil = [...angka];
+
+            hasil.sort(function (a, b) {
+                return a - b;
+            });
+
+            return hasil;
+        }
+
+        let angka2 = [8, 3, 5, 1, 9, 2];
+
+        console.log("2. Urutan angka: " + urutkanAngka(angka2));
+
+
+        function angkaTerbesar(angka) {
+            let terbesar = angka[0];
+
+            for (let i = 1; i < angka.length; i++) {
+                if (angka[i] > terbesar) {
+                    terbesar = angka[i];
+                }
+            }
+
+            return terbesar;
+        }
+
+        let angka3 = [10, 25, 8, 40, 15];
+
+        console.log("3. Angka terbesar: " + angkaTerbesar(angka3));
+
+
+        function fibonacci(n) {
+            let deret = [];
+
+            for (let i = 0; i < n; i++) {
+
+                if (i == 0) {
+                    deret.push(0);
+                }
+                else if (i == 1) {
+                    deret.push(1);
+                }
+                else {
+                    deret.push(deret[i - 1] + deret[i - 2]);
+                }
+
+            }
+
+            return deret;
+        }
+
+        console.log("4. Deret Fibonacci: " + fibonacci(10));
+
+
+        function jumlahArray(angka) {
+            let total = 0;
+
+            for (let i = 0; i < angka.length; i++) {
+                total = total + angka[i];
+            }
+
+            return total;
+        }
+
+        let angka5 = [10, 20, 30, 40, 50];
+
+        console.log("5. Jumlah seluruh angka: " + jumlahArray(angka5));
+
+    </script>
+
+</body>
+
+</html>
